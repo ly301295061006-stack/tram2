@@ -1,0 +1,65 @@
+<style>
+  .map-container {
+    position: relative;
+    display: inline-block;
+  }
+  .hotspot {
+    position: absolute;
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: rgba(255,0,0,0.5);
+    cursor: pointer;
+  }
+  .info-box {
+    display: none;
+    position: absolute;
+    top: 0; left: 100%;
+    margin-left: 15px;
+    width: 250px;
+    padding: 10px;
+    background: #fff;
+    border: 2px solid #333;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    z-index: 10;
+  }
+</style>
+
+<div class="map-container">
+  <!-- Ảnh nền -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/9b/Vietnam_village.jpg" 
+       width="800" alt="Không gian lễ hội Tày Nùng">
+
+  <!-- Hotspot 1 -->
+  <div class="hotspot" style="top: 200px; left: 180px;" onclick="showInfo('info1')"></div>
+  <div id="info1" class="info-box">
+    <h4>Lễ vật truyền thống</h4>
+    <p>Thịt lợn, gà, rượu, bánh khảo, bánh bỏng... tượng trưng cho lòng biết ơn trời đất, cầu mùa màng bội thu.</p>
+    <button onclick="hideInfo('info1')">Đóng</button>
+  </div>
+
+  <!-- Hotspot 2 -->
+  <div class="hotspot" style="top: 300px; left: 420px;" onclick="showInfo('info2')"></div>
+  <div id="info2" class="info-box">
+    <h4>Nông sản bản địa</h4>
+    <p>Các sản phẩm như thóc, ngô, rau củ... phản ánh sự cần cù của dân bản và niềm tin về cuộc sống no đủ.</p>
+    <button onclick="hideInfo('info2')">Đóng</button>
+  </div>
+
+  <!-- Hotspot 3 -->
+  <div class="hotspot" style="top: 250px; left: 650px;" onclick="showInfo('info3')"></div>
+  <div id="info3" class="info-box">
+    <h4>Đồ trang trí dân gian</h4>
+    <p>Hoa văn, cờ hội và đồ thủ công phản ánh thẩm mỹ, niềm vui và tinh thần gắn kết cộng đồng Tày – Nùng.</p>
+    <button onclick="hideInfo('info3')">Đóng</button>
+  </div>
+</div>
+
+<script>
+  function showInfo(id) {
+    document.getElementById(id).style.display = 'block';
+  }
+  function hideInfo(id) {
+    document.getElementById(id).style.display = 'none';
+  }
+</script>
